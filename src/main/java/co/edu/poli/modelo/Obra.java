@@ -17,7 +17,7 @@ public class Obra {
     }
 
     // Getters y Setters
-    public int getId() { // ✅ ESTE ES EL MÉTODO CORRECTO
+    public int getId() { //  ESTE ES EL MÉTODO CORRECTO
         return id;
     }
 
